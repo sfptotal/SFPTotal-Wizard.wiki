@@ -29,3 +29,5 @@ Example:
 `PAUSE`
 
 `R2A000007F`
+
+### How to use?
