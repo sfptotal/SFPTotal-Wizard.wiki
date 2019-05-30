@@ -15,12 +15,12 @@ For default, the software doing the write without entry a password. To set up a 
 Set flag **Entering the password before writing data** and set password entry preferences to activate the function.
 
 Standart preferences for coding SFP and SFP+ transceivers:
-Table address: `A2`
-Password address: `7B`
+* Table address: `A2`
+* Password address: `7B`
 
 Standart preferences for coding XFP and QSFP transceivers:
-Table address: `A0`
-Password address: `7B`
+* Table address: `A0`
+* Password address: `7B`
 
 ![](https://wiki.sfptotal.com/images/7/75/Sfptotal-wizard-1046-password-settings.png)
 ### Note
