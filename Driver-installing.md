@@ -1,3 +1,4 @@
+Download the driver for coding boards SFPTotal Plus and SFPTotal Mini:
 https://sfptotal.io/download/Drivers/SFPTotal%20Driver.zip
 
 1. Unzip archive with driver and certificate to new folder.
