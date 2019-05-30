@@ -1,11 +1,16 @@
 ![](https://wiki.sfptotal.com/images/a/a9/Sfptotal-wizard-1046-user-interface.png?1)
 
+### File controls
 ![](https://wiki.sfptotal.com/images/7/77/Sfptotal-wizard-1046-file-buttons.png)
 
+### Service buttons
 ![](https://wiki.sfptotal.com/images/6/6f/Sfptotal-wizard-1046-control-buttons.png)
 
+### Page select controls
 ![](https://wiki.sfptotal.com/images/3/35/Sfptotal-wizard-1046-select-table.png)
 
+### Code editor
 ![](https://wiki.sfptotal.com/images/b/b6/Sfptotal-wizard-1046-editor.png)
 
+### Code details
 ![](https://wiki.sfptotal.com/images/5/58/Sfptotal-wizard-1046-code-details.png)
