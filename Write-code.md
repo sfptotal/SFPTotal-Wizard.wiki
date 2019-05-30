@@ -1,6 +1,6 @@
 The software supports write operations to all available address spaces of transceivers.
 
-There are have read-only and write-protected areas in transceivers memory.  It's recommended you familiarize yourself with transceivers memory mapping in the [[Transceiver memory map]]
+`There are have read-only and write-protected areas in transceivers memory.  It's recommended you familiarize yourself with transceivers memory mapping in the [[Transceiver memory map]]`
 
 1. Connect a coding board to PC
 1. Run SFPTotal Wizard
