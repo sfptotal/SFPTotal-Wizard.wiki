@@ -12,5 +12,7 @@ For default, the software doing the write without entry a password. To set up a 
 
 ![](https://wiki.sfptotal.com/images/b/b6/Sfptotal-wizard-1046-set-password.png)
 
+Set flag **Entering the password before writing data** and set password entry preferences to activate the function.
+
 ![](https://wiki.sfptotal.com/images/7/75/Sfptotal-wizard-1046-password-settings.png)
 ### Note
