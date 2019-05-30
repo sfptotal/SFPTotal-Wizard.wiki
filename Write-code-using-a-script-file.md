@@ -19,8 +19,13 @@ The script is a text file, in which each individual instruction begins on a new 
 Example:
 
 `w2A2007B0311223344`
+
 `w2A000007F{00;7F}`
+
 `w2A2007F0080`
+
 `w2A200FF0001`
+
 `PAUSE`
+
 `R2A000007F`
