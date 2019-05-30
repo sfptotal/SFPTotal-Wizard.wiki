@@ -6,3 +6,5 @@ For default, the software automatically checks these values when you making chan
 You can disable this feature with flag in menu **Edit - Autoset checksum**.
 
 Use **Edit - Set checksums** or special button on general window to recalculate and set correct checksums for the code.
+
+![](https://wiki.sfptotal.com/images/5/5f/Sfptotal-wizard-1046-checksum-menu.png)
