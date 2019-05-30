@@ -21,6 +21,8 @@ Same as QERR:R20 for write operations.
 
 The transceiver responses on address byte with write instruction, but didn't response on data byte. It happens when transceiver didn't have a time to save previous data block and there was transfered new one block. In this case recommended to use [[General seetings]] to change a pause beetween transfer the blocks for write operations.
 
+Also, this error could be returned when you try to write Table A0 for write-protected transceivers not using a password for unlock.
+
 ### QERR:x00
 
 Unknown error on the databus.
