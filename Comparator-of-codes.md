@@ -1,0 +1,1 @@
+![](http://wiki.sfptotal.ru/images/6/62/Compare-codes.jpg)
