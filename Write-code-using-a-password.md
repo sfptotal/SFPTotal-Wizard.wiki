@@ -8,7 +8,9 @@ For example:
 `AAABACAD`
 `FFFFFFFF`
 
-
 For default, the software doing the write without entry a password. To set up a password entry preferences  you should use menu **Control - Set a password**.
 
+![](https://wiki.sfptotal.com/images/b/b6/Sfptotal-wizard-1046-set-password.png)
+
+![](https://wiki.sfptotal.com/images/7/75/Sfptotal-wizard-1046-password-settings.png)
 ### Note
