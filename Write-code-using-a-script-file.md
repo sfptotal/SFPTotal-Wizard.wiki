@@ -7,4 +7,10 @@ For example:
 * Write algorithm has more than one instruction
 * etc.
 
-In that case you have to use SFPTotal Protocol instructions to build a script file and provide correct sequence for success write into transceiver.
+In that case you have to build a script file and provide correct sequence for success write into transceiver.
+
+### What is a script?
+
+Scripts are a special mechanism that do the sequential transmission of instructions to programmer which execute commands for writing and reading code from the transceiver's memory. Scripts are used in the case when it is necessary to implement a specific transceiver programming mechanism, the writing algorithm in which differs from the standard and requires a number of special actions to successfully save the code changes in the transceiver's memory.
+
+The script is a text file, in which each individual instruction begins on a new line. Instructions (commands) are implemented based on the SFPTotal command protocol in accordance with the device version.
