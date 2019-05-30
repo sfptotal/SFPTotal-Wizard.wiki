@@ -2,6 +2,8 @@ Serial ID page contains two checksums _CC_BASE_ and _CC_EXT_ which should be cal
 
 Use menu **Edit - Verify checksum** to check values of _CC_BASE_ and _CC_EXT_ for the code. The fields in editor area will be **green** when checksums are correct and **red** when are not.
 
+![](https://wiki.sfptotal.com/images/4/47/Sfptotal-wizard-1046-checksum-wrong.png)
+
 For default, the software automatically checks these values when you making changes in the code. 
 You can disable this feature with flag in menu **Edit - Autoset checksum**.
 
