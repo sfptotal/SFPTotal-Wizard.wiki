@@ -11,3 +11,5 @@
 * `Codes path for default` - catalog for opening and saving codes
 * `Scripts path for default` - catalog for script files
 * `API button URL` - URL for API requests
+
+## Note
