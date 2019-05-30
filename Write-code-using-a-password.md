@@ -1,1 +1,5 @@
-Most OEM and brand 10G and above transceivers are write-protected and require password entry to unlock Serial ID page for changes.
+Most 10G and above transceivers are write-protected and require password entry to unlock Serial ID page for changes.
+
+The software supports write to write-protected transceivers using a password (MSA SFF-8472). You can use passwords length 4 bytes. Password entry doing in hexadecimal format using uppercase letters (A - F) and numeric (0 - 9).
+
+For default, the software doing write the code without entry a password.
