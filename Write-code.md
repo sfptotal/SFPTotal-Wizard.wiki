@@ -9,3 +9,7 @@ The software supports write operations to all available address spaces of transc
 1. Use menu **Control - Write to transceiver** or special button on general window.
 
 If the data have been written without any error, the software shows **WRITE OK** in the operation log area. Result of the write will be shown on software's window. 
+
+**WRITE FAIL**
+
+This response means that write process was unsuccessful.  `WRITE FAIL` appears when you trying to write to write-protected transceiver or read-only area.
