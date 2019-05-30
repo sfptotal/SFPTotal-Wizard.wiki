@@ -18,6 +18,7 @@
 
 ### Page select controls
 ![](https://wiki.sfptotal.com/images/3/35/Sfptotal-wizard-1046-select-table.png)
+Use this controls to select module type and page for read and write operations.
 
 ### Code editor
 ![](https://wiki.sfptotal.com/images/b/b6/Sfptotal-wizard-1046-editor.png)
