@@ -19,4 +19,5 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[Comparator of codes]]
 * [[API request button]]
 * [[Back up transceiver code]]
+* [[General settings]]
 * [[Error codes and description]]
