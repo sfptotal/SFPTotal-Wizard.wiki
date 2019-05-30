@@ -16,5 +16,6 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[Digital diagnostic monitoring]]
 * [[Search password for write-protected transceiver]]
 * [[Comparator of codes]]
+* [[API request button]]
 * [[Back up transceiver code]]
 * [[Error codes and description]]
