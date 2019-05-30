@@ -4,6 +4,7 @@ For example:
 * The software returns WRITE OK but the transceiver doesn't save changes after power cycle
 * Transceiver requires specific command after write to commit the changes
 * Transceiver use unspecified address to apply the code changes
+* Programmer returns QERR on write operations
 * Write algorithm has more than one instruction
 * etc.
 
