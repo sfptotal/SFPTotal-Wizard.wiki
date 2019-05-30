@@ -5,8 +5,7 @@ For example:
 * Transceiver requires specific command after write to commit the changes
 * Transceiver use unspecified address to apply the code changes
 * Programmer returns QERR on write operations
-* Write algorithm has more than one instruction
-* etc.
+* Vendor algorithm require more than two operations
 
 In that case you have to build a script file and provide correct sequence for success write into transceiver.
 
