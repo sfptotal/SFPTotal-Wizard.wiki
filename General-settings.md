@@ -1,0 +1,1 @@
+**Tools - General settings** contains special parameters for working mode of programming board and the software.
