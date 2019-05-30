@@ -20,6 +20,7 @@
 ![](https://wiki.sfptotal.com/images/3/35/Sfptotal-wizard-1046-select-table.png)
 
 ### Code editor
+The tab < CODE TABLE > contains editor of current code presented with two equivalent grids with HEX and ASCII formats.
 ![](https://wiki.sfptotal.com/images/b/b6/Sfptotal-wizard-1046-editor.png)
 
 ### Code details
