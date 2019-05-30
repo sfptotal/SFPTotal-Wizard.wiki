@@ -13,6 +13,7 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[Write code using a script file]]
 * [[Export and import code]]
 * [[Checksums]]
+* [[Digital diagnostic monitoring]]
 * [[Search password for write-protected transceiver]]
 * [[Comparator of codes]]
 * [[Back up transceiver code]]
