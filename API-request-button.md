@@ -20,3 +20,7 @@ The response have to contain JSON string with follow required parameters:
 * `module_type` - selected module type (0 - GBIC, 1 - SFP, 2 - SFP+, 3 - XFP, 4 - QSFP)
 * `table` - address table (example: A0, A2)
 * `offset`- offset for code fragment (example: 00, 80)
+
+When `status=1`, the software doing import responsed code to editor area and doing the script instructions.
+
+When `status=0`, the software show `message` text. This mode could be used when you need to validate the code using custom script placed on HTTP server and get a text message about results.
