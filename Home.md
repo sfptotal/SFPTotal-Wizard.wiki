@@ -11,6 +11,7 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[Write code]]
 * [[Write code using a password]]
 * [[Write code using a script file]]
+* [[Automatic write when connecting a transceiver]]
 * [[Export and import code]]
 * [[Checksums]]
 * [[Digital diagnostic monitoring]]
