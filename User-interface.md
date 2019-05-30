@@ -6,6 +6,11 @@
 ### Service buttons
 ![](https://wiki.sfptotal.com/images/6/6f/Sfptotal-wizard-1046-control-buttons.png)
 
+Calculate Checksums
+Read code button
+Write code button
+
+
 ### Page select controls
 ![](https://wiki.sfptotal.com/images/3/35/Sfptotal-wizard-1046-select-table.png)
 
