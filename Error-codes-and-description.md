@@ -15,4 +15,6 @@ If you got QERR:R20 on reading Table A2, it mean that module doesn't have Table 
 
 ### QERR:W20
 
+Same as QERR:R20 for write operations.
+
 ### QERR:W30
