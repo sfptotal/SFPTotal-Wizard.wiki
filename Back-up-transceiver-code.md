@@ -1,1 +1,1 @@
-Since version 1.0.4.6 the software supports automatic back up all available pages of transceivers before doing operations read or write.
+Since version 1.0.4.6 the software supports automatic back up function for all available pages of transceiver before doing operations read or write.
