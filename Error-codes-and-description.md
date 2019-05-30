@@ -19,4 +19,4 @@ Same as QERR:R20 for write operations.
 
 ### QERR:W30
 
-The transceiver responsed on address byte with write instruction, but didn't response on data byte.
+The transceiver responses on address byte with write instruction, but didn't response on data byte. It happens when transceiver didn't have a time to save previous data block and there was transfered new one block. In this case recommended to use [[General seetings]] to change a pause beetween transfer the blocks for write operations.
