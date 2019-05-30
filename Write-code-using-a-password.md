@@ -26,7 +26,7 @@ Standart preferences for coding XFP and QSFP transceivers:
 
 Use **SAVE** button to apply the preferences or press Cancel.
 
-After
+After set password entry preferences, the software will do the write using a password when you press write button as it works for [[Write code]]
 
 ### Note
 * If you used scripts before this, there is need to reset script preferences with menu Control - Write using a script - Reset script
