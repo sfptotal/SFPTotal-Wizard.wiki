@@ -17,3 +17,4 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[Search password for write-protected transceiver]]
 * [[Comparator of codes]]
 * [[Back up transceiver code]]
+* [[Error codes and description]]
