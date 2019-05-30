@@ -1,0 +1,1 @@
+Serial ID page contains two checksums CC_BASE and CC_EXT which should be calculated after doing any changes in the code. These checksums are used to verify the integrity of the main transceiver code.
