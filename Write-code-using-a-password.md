@@ -26,5 +26,7 @@ Standart preferences for coding XFP and QSFP transceivers:
 
 Use **SAVE** button to apply the preferences or press Cancel.
 
+After
+
 ### Note
 * If you used scripts before this, there is need to reset script preferences with menu Control - Write using a script - Reset script
