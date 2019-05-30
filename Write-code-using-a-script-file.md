@@ -1,0 +1,1 @@
+Some transceivers don't support MSA standards to implement write-protection functions. In that case you have to use SFPTotal Protocol instructions to build a script file and provide correct sequence for success write into transceiver.
