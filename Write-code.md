@@ -14,7 +14,7 @@ Follow next steps to do the write:
 
 When the software send write command, the coding board execute write sequence, then read the same area after write done and return read data to the software. 
 
-The software compares written data and response after operation complete and show the result.
+The software compares written data and response after operation complete and shows the result.
 
 If the data have been written without any error, the software show `WRITE OK` message in the operation log area. Result of the write will be shown on software's window. 
 
