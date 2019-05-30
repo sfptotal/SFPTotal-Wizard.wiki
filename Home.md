@@ -4,7 +4,7 @@ Read the User Guide to get know more about basic features and opportunities befo
 
 # User guide
 * [[System requirements]]
-* [[Connection to PC]]
+* [[Driver installing]]
 * [[User interface]]
 * [[Transceiver memory map]]
 * [[Read code from transceiver]]
