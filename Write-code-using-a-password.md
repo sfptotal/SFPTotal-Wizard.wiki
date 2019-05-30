@@ -6,6 +6,7 @@ For example:
 `00000000`
 `00001011`
 `AAABACAD`
+`FFFFFFFF`
 
 
 For default, the software doing write the code without entry a password. To set up a password entry preferences  you should use menu **Control - Set a password**.
