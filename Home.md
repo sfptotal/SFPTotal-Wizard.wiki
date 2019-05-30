@@ -10,4 +10,5 @@ SFPTotal Wizard is provided as official software for programming boards support.
 8. [[Export and import code]]
 9. [[Checksums]]
 10. [[Search password for write-protected transceiver]]
-11. [[Search password for write-protected transceiver]]
+11. [[Comparator of codes]]
+11. [[Back up transceiver code]]
