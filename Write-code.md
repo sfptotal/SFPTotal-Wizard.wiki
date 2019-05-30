@@ -22,4 +22,4 @@ If the data have been written without any error, the software show `WRITE OK` me
 
 This response means that write process was unsuccessful.  `WRITE FAIL` appears when you trying to write to write-protected transceiver or read-only area.
 
-Get knwo how to do the [[Write code using a password]]
+Get know how to do the [[Write code using a password]]
