@@ -9,4 +9,4 @@ For example:
 `FFFFFFFF`
 
 
-For default, the software doing write the code without entry a password. To set up a password entry preferences  you should use menu **Control - Set a password**.
+For default, the software doing the write without entry a password. To set up a password entry preferences  you should use menu **Control - Set a password**.
