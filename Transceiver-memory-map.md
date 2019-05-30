@@ -1,3 +1,3 @@
-###GBIC, SFP and SFP+
+### GBIC, SFP and SFP+
 
-###XFP and QSFP
+### XFP and QSFP
