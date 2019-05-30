@@ -1,4 +1,4 @@
-Some transceivers don't support MSA standards to implement write-protection functions. 
+Some transceivers don't support MSA standards to implement write-protection functions. Therefore, it is not possible to write to the module, even when the password is well known.
 
 For example:
 * The software returns WRITE OK but the transceiver doesn't save changes after power cycle
