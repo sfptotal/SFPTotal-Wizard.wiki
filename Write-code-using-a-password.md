@@ -1,0 +1,1 @@
+Most 10G and above transceivers are write-protected and require password entry to unlock Serial ID page for changes.
