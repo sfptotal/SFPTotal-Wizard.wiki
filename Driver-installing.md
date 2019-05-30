@@ -1,3 +1,5 @@
+[https://sfptotal.io/download/Drivers/SFPTotal%20Driver.zip](Download driver)
+
 1. Unzip archive with driver and certificate to new folder.
 2. Start cmd.exe under Administrator permissions.
 3. Go to new folder with unziped files using command "cd FOLDER_PATH".
