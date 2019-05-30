@@ -6,6 +6,7 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[System requirements]]
 * [[Connection to PC]]
 * [[User interface]]
+* [[Transceiver memory map]]
 * [[Read code from transceiver]]
 * [[Write code]]
 * [[Write code using a password]]
