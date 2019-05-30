@@ -6,6 +6,7 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[System requirements]]
 * [[Driver installing]]
 * [[User interface]]
+* [[Connection settings]]
 * [[Transceiver memory map]]
 * [[Read code from transceiver]]
 * [[Write code]]
