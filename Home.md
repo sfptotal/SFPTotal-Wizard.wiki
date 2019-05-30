@@ -9,11 +9,13 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[Transceiver memory map]]
 * [[Read code from transceiver]]
 * [[Write code]]
+* [[Export and import code]]
+* [[Checksums]]
+
 * [[Write code using a password]]
 * [[Write code using a script file]]
 * [[Automatic write when connecting a transceiver]]
-* [[Export and import code]]
-* [[Checksums]]
+
 * [[Digital diagnostic monitoring]]
 * [[Search password for write-protected transceiver]]
 * [[Comparator of codes]]
