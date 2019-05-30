@@ -5,4 +5,4 @@ Use menu **Edit - Verify checksum** to check values of _CC_BASE_ and _CC_EXT_ fo
 For default, the software automatically checks these values when you making changes in the code. 
 You can disable this feature with flag in menu **Edit - Autoset checksum**.
 
-Use **Edit - Set checksums** to recalculate and set correct checksums for the code.
+Use **Edit - Set checksums** or special button on general window to recalculate and set correct checksums for the code.
