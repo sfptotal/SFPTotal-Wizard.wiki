@@ -23,4 +23,7 @@ Standart preferences for coding XFP and QSFP transceivers:
 * Password address: `7B`
 
 ![](https://wiki.sfptotal.com/images/7/75/Sfptotal-wizard-1046-password-settings.png)
+
+Use **SAVE** button to apply the preferences or press Cancel.
+
 ### Note
