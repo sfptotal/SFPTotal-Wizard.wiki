@@ -10,6 +10,6 @@ https://sfptotal.io/download/Drivers/SFPTotal%20Driver.zip
 
 	`.\cer\certmgr.exe -add .\cer\SFPTotalTeam.cer -s -r localMachine TRUSTEDPUBLISHER`
 	
-5. Execute next command to add driver in system:
+5. Execute following command to import driver in the system:
 	
 	`pnputil -i -a "SFPTotal Device.inf"`
