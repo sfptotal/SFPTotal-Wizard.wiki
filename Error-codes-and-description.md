@@ -5,7 +5,7 @@ There were connected more than one transceiver to the coding board. Leave just o
 
 ### QERR:SCL / QERR:SDA
 
-The I2C data bus line has been pulled to the ground by transceivers side. The I2C data bus line has been pulled to the ground by transceivers side. Data bus is blocked. Data transfer is impossible.
+The I2C data bus line has been pulled to the ground by transceivers side. Data bus is blocked. Data transfer is impossible.
 
 ### QERR:R20
 
