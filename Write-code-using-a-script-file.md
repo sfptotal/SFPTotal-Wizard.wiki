@@ -32,3 +32,5 @@ Example:
 ### How to use?
 
 Use menu  **Control - Write using a script - Select a script file** to upload a script. The uploaded script will be used for doing write operation when you press write button.
+
+Use menu **Control - Write using a script - Reset script** to reset a script.
