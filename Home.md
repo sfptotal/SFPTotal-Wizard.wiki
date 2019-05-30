@@ -1,4 +1,6 @@
-**SFPTotal Wizard** is official free software for SFPTotal coding boards. Read the User Guide to get know more about basic features and opportunities before using coding boards.
+**SFPTotal Wizard** is official free software for SFPTotal coding boards. 
+
+Read the User Guide to get know more about basic features and opportunities before using coding boards.
 
 # User guide
 * [[System requirements]]
