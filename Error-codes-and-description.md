@@ -18,3 +18,5 @@ If you got QERR:R20 on reading Table A2, it mean that module doesn't have Table 
 Same as QERR:R20 for write operations.
 
 ### QERR:W30
+
+The transceiver responsed on address byte with write instruction, but didn't response on data byte.
