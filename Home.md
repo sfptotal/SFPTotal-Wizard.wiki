@@ -24,4 +24,4 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[Error codes and description]]
 
 # FAQ
-*[[The software response nothing on read command]]
+* [[The software response nothing on read command]]
