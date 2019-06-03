@@ -6,4 +6,4 @@ For solving the problem, send following command to reduce a speed of data transm
 
 `USBDELAY=80`
 
-Use menu **Tools - Display show serial port data** to shown in the log area all data which the board returns to the software.
+Use menu **Tools - Display serial port data** to shown in the log area all data which the board returns to the software.
