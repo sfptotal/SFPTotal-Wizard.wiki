@@ -22,3 +22,6 @@ Read the User Guide to get know more about basic features and opportunities befo
 * [[Back up transceiver code]]
 * [[General settings]]
 * [[Error codes and description]]
+
+# FAQ
+*[[The software response nothing on read command]]
